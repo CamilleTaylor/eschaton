@@ -357,7 +357,364 @@
    },
    "prev": "0000000000000000000000000000000000000000000000000000000000000000",
    "hash": "736008f1ab75be40eacf892ed9a9aa634cc2a745a02ed9ee2b3a34be876480bb"
+  },
+  {
+   "seq": 2,
+   "type": "forecast-batch",
+   "issued": "2026-12-27T13:33:35.347Z",
+   "body": {
+    "target": "2027-01",
+    "horizon": "calendar month 2027-01 (UTC), resolved after 2027-01-31",
+    "state": {
+     "month": "2026-12",
+     "days": 26,
+     "items": 410,
+     "note": "month to date when issued"
+    },
+    "training": {
+     "from": "2016-01",
+     "to": "2026-11",
+     "months": 127
+    },
+    "published": "persistence",
+    "models": {
+     "base": "long-run base rate",
+     "persistence": "base rate given whether the theme was above its median in the state month",
+     "convergence": "persistence, further split by whether 3+ themes ran high at once in the state month"
+    },
+    "methodInvalidation": "After 12 resolved months: if the momentum (persistence) model's mean Brier score is not below the base-rate model's, the momentum claim is refuted; if the convergence model does not beat momentum, the convergence signal adds no predictive value.",
+    "code": "js/forecast.js",
+    "indexGenerated": "2026-12-27T13:33:35.303Z",
+    "forecasts": [
+     {
+      "kind": "theme",
+      "theme": "cataclysm",
+      "target": "2027-01",
+      "threshold": 0.08805,
+      "event": "above-median",
+      "lastState": 1,
+      "lastValue": 0.14878,
+      "p": {
+       "base": 0.492,
+       "persistence": 0.547,
+       "convergence": 0.654
+      },
+      "id": "2027-01/cataclysm",
+      "question": "Will \"Fire & explosions\" be above its usual level in 2027-01?",
+      "criteria": "Resolves YES if more than 8.80% of the news items in Wikipedia's Current events portal for 2027-01 touch the theme \"Fire & explosions\" (the theme's median monthly share over 2016-01 to 2026-11), as measured by ESCHATON's lexicon. Otherwise NO.",
+      "invalidation": "Wrong if the 2027-01 share ends at or below 8.80%.",
+      "baseRate": 0.492,
+      "probability": 0.547
+     },
+     {
+      "kind": "theme",
+      "theme": "war",
+      "target": "2027-01",
+      "threshold": 0.3,
+      "event": "above-median",
+      "lastState": 1,
+      "lastValue": 0.39268,
+      "p": {
+       "base": 0.492,
+       "persistence": 0.844,
+       "convergence": 0.852
+      },
+      "id": "2027-01/war",
+      "question": "Will \"War & violence\" be above its usual level in 2027-01?",
+      "criteria": "Resolves YES if more than 30.00% of the news items in Wikipedia's Current events portal for 2027-01 touch the theme \"War & violence\" (the theme's median monthly share over 2016-01 to 2026-11), as measured by ESCHATON's lexicon. Otherwise NO.",
+      "invalidation": "Wrong if the 2027-01 share ends at or below 30.00%.",
+      "baseRate": 0.492,
+      "probability": 0.844
+     },
+     {
+      "kind": "theme",
+      "theme": "plague",
+      "target": "2027-01",
+      "threshold": 0.02103,
+      "event": "above-median",
+      "lastState": 1,
+      "lastValue": 0.02439,
+      "p": {
+       "base": 0.492,
+       "persistence": 0.785,
+       "convergence": 0.588
+      },
+      "id": "2027-01/plague",
+      "question": "Will \"Disease & outbreaks\" be above its usual level in 2027-01?",
+      "criteria": "Resolves YES if more than 2.10% of the news items in Wikipedia's Current events portal for 2027-01 touch the theme \"Disease & outbreaks\" (the theme's median monthly share over 2016-01 to 2026-11), as measured by ESCHATON's lexicon. Otherwise NO.",
+      "invalidation": "Wrong if the 2027-01 share ends at or below 2.10%.",
+      "baseRate": 0.492,
+      "probability": 0.785
+     },
+     {
+      "kind": "theme",
+      "theme": "decline",
+      "target": "2027-01",
+      "threshold": 0.01264,
+      "event": "above-median",
+      "lastState": 1,
+      "lastValue": 0.01951,
+      "p": {
+       "base": 0.492,
+       "persistence": 0.672,
+       "convergence": 0.75
+      },
+      "id": "2027-01/decline",
+      "question": "Will \"Corruption & decay\" be above its usual level in 2027-01?",
+      "criteria": "Resolves YES if more than 1.26% of the news items in Wikipedia's Current events portal for 2027-01 touch the theme \"Corruption & decay\" (the theme's median monthly share over 2016-01 to 2026-11), as measured by ESCHATON's lexicon. Otherwise NO.",
+      "invalidation": "Wrong if the 2027-01 share ends at or below 1.26%.",
+      "baseRate": 0.492,
+      "probability": 0.672
+     },
+     {
+      "kind": "theme",
+      "theme": "tyrant",
+      "target": "2027-01",
+      "threshold": 0.01758,
+      "event": "above-median",
+      "lastState": 0,
+      "lastValue": 0.01707,
+      "p": {
+       "base": 0.5,
+       "persistence": 0.431,
+       "convergence": 0.4
+      },
+      "id": "2027-01/tyrant",
+      "question": "Will \"Tyranny & crackdowns\" be above its usual level in 2027-01?",
+      "criteria": "Resolves YES if more than 1.76% of the news items in Wikipedia's Current events portal for 2027-01 touch the theme \"Tyranny & crackdowns\" (the theme's median monthly share over 2016-01 to 2026-11), as measured by ESCHATON's lexicon. Otherwise NO.",
+      "invalidation": "Wrong if the 2027-01 share ends at or below 1.76%.",
+      "baseRate": 0.5,
+      "probability": 0.431
+     },
+     {
+      "kind": "theme",
+      "theme": "network",
+      "target": "2027-01",
+      "threshold": 0.01357,
+      "event": "above-median",
+      "lastState": 1,
+      "lastValue": 0.02439,
+      "p": {
+       "base": 0.492,
+       "persistence": 0.516,
+       "convergence": 0.5
+      },
+      "id": "2027-01/network",
+      "question": "Will \"Networks & hacking\" be above its usual level in 2027-01?",
+      "criteria": "Resolves YES if more than 1.36% of the news items in Wikipedia's Current events portal for 2027-01 touch the theme \"Networks & hacking\" (the theme's median monthly share over 2016-01 to 2026-11), as measured by ESCHATON's lexicon. Otherwise NO.",
+      "invalidation": "Wrong if the 2027-01 share ends at or below 1.36%.",
+      "baseRate": 0.492,
+      "probability": 0.516
+     },
+     {
+      "kind": "theme",
+      "theme": "renewal",
+      "target": "2027-01",
+      "threshold": 0.00444,
+      "event": "above-median",
+      "lastState": 1,
+      "lastValue": 0.00732,
+      "p": {
+       "base": 0.5,
+       "persistence": 0.609,
+       "convergence": 0.704
+      },
+      "id": "2027-01/renewal",
+      "question": "Will \"Peace & renewal\" be above its usual level in 2027-01?",
+      "criteria": "Resolves YES if more than 0.44% of the news items in Wikipedia's Current events portal for 2027-01 touch the theme \"Peace & renewal\" (the theme's median monthly share over 2016-01 to 2026-11), as measured by ESCHATON's lexicon. Otherwise NO.",
+      "invalidation": "Wrong if the 2027-01 share ends at or below 0.44%.",
+      "baseRate": 0.5,
+      "probability": 0.609
+     },
+     {
+      "kind": "theme",
+      "theme": "deluge",
+      "target": "2027-01",
+      "threshold": 0.02299,
+      "event": "above-median",
+      "lastState": 1,
+      "lastValue": 0.04146,
+      "p": {
+       "base": 0.492,
+       "persistence": 0.738,
+       "convergence": 0.821
+      },
+      "id": "2027-01/deluge",
+      "question": "Will \"Floods & storms\" be above its usual level in 2027-01?",
+      "criteria": "Resolves YES if more than 2.30% of the news items in Wikipedia's Current events portal for 2027-01 touch the theme \"Floods & storms\" (the theme's median monthly share over 2016-01 to 2026-11), as measured by ESCHATON's lexicon. Otherwise NO.",
+      "invalidation": "Wrong if the 2027-01 share ends at or below 2.30%.",
+      "baseRate": 0.492,
+      "probability": 0.738
+     },
+     {
+      "kind": "theme",
+      "theme": "earth",
+      "target": "2027-01",
+      "threshold": 0.01754,
+      "event": "above-median",
+      "lastState": 1,
+      "lastValue": 0.02683,
+      "p": {
+       "base": 0.5,
+       "persistence": 0.662,
+       "convergence": 0.655
+      },
+      "id": "2027-01/earth",
+      "question": "Will \"Earthquakes & volcanoes\" be above its usual level in 2027-01?",
+      "criteria": "Resolves YES if more than 1.75% of the news items in Wikipedia's Current events portal for 2027-01 touch the theme \"Earthquakes & volcanoes\" (the theme's median monthly share over 2016-01 to 2026-11), as measured by ESCHATON's lexicon. Otherwise NO.",
+      "invalidation": "Wrong if the 2027-01 share ends at or below 1.75%.",
+      "baseRate": 0.5,
+      "probability": 0.662
+     },
+     {
+      "kind": "theme",
+      "theme": "ecology",
+      "target": "2027-01",
+      "threshold": 0.00761,
+      "event": "above-median",
+      "lastState": 0,
+      "lastValue": 0.00732,
+      "p": {
+       "base": 0.5,
+       "persistence": 0.415,
+       "convergence": 0.294
+      },
+      "id": "2027-01/ecology",
+      "question": "Will \"Climate & nature\" be above its usual level in 2027-01?",
+      "criteria": "Resolves YES if more than 0.76% of the news items in Wikipedia's Current events portal for 2027-01 touch the theme \"Climate & nature\" (the theme's median monthly share over 2016-01 to 2026-11), as measured by ESCHATON's lexicon. Otherwise NO.",
+      "invalidation": "Wrong if the 2027-01 share ends at or below 0.76%.",
+      "baseRate": 0.5,
+      "probability": 0.415
+     },
+     {
+      "kind": "theme",
+      "theme": "population",
+      "target": "2027-01",
+      "threshold": 0.02247,
+      "event": "above-median",
+      "lastState": 0,
+      "lastValue": 0.02195,
+      "p": {
+       "base": 0.492,
+       "persistence": 0.292,
+       "convergence": 0.231
+      },
+      "id": "2027-01/population",
+      "question": "Will \"Migration & population\" be above its usual level in 2027-01?",
+      "criteria": "Resolves YES if more than 2.25% of the news items in Wikipedia's Current events portal for 2027-01 touch the theme \"Migration & population\" (the theme's median monthly share over 2016-01 to 2026-11), as measured by ESCHATON's lexicon. Otherwise NO.",
+      "invalidation": "Wrong if the 2027-01 share ends at or below 2.25%.",
+      "baseRate": 0.492,
+      "probability": 0.292
+     },
+     {
+      "kind": "theme",
+      "theme": "wealth",
+      "target": "2027-01",
+      "threshold": 0.01304,
+      "event": "above-median",
+      "lastState": 1,
+      "lastValue": 0.01951,
+      "p": {
+       "base": 0.492,
+       "persistence": 0.656,
+       "convergence": 0.731
+      },
+      "id": "2027-01/wealth",
+      "question": "Will \"Money & markets\" be above its usual level in 2027-01?",
+      "criteria": "Resolves YES if more than 1.30% of the news items in Wikipedia's Current events portal for 2027-01 touch the theme \"Money & markets\" (the theme's median monthly share over 2016-01 to 2026-11), as measured by ESCHATON's lexicon. Otherwise NO.",
+      "invalidation": "Wrong if the 2027-01 share ends at or below 1.30%.",
+      "baseRate": 0.492,
+      "probability": 0.656
+     },
+     {
+      "kind": "theme",
+      "theme": "inversion",
+      "target": "2027-01",
+      "threshold": 0.00501,
+      "event": "above-median",
+      "lastState": 1,
+      "lastValue": 0.01463,
+      "p": {
+       "base": 0.5,
+       "persistence": 0.547,
+       "convergence": 0.556
+      },
+      "id": "2027-01/inversion",
+      "question": "Will \"Upheaval & reversals\" be above its usual level in 2027-01?",
+      "criteria": "Resolves YES if more than 0.50% of the news items in Wikipedia's Current events portal for 2027-01 touch the theme \"Upheaval & reversals\" (the theme's median monthly share over 2016-01 to 2026-11), as measured by ESCHATON's lexicon. Otherwise NO.",
+      "invalidation": "Wrong if the 2027-01 share ends at or below 0.50%.",
+      "baseRate": 0.5,
+      "probability": 0.547
+     },
+     {
+      "kind": "theme",
+      "theme": "deception",
+      "target": "2027-01",
+      "threshold": 0.00822,
+      "event": "above-median",
+      "lastState": 1,
+      "lastValue": 0.00976,
+      "p": {
+       "base": 0.5,
+       "persistence": 0.625,
+       "convergence": 0.724
+      },
+      "id": "2027-01/deception",
+      "question": "Will \"Hoaxes & deception\" be above its usual level in 2027-01?",
+      "criteria": "Resolves YES if more than 0.82% of the news items in Wikipedia's Current events portal for 2027-01 touch the theme \"Hoaxes & deception\" (the theme's median monthly share over 2016-01 to 2026-11), as measured by ESCHATON's lexicon. Otherwise NO.",
+      "invalidation": "Wrong if the 2027-01 share ends at or below 0.82%.",
+      "baseRate": 0.5,
+      "probability": 0.625
+     },
+     {
+      "kind": "convergence",
+      "target": "2027-01",
+      "threshold": 3,
+      "event": "high-convergence",
+      "lastState": 1,
+      "lastCount": 4,
+      "p": {
+       "base": 0.328,
+       "persistence": 0.429,
+       "convergence": 0.429
+      },
+      "p90": {
+       "cataclysm": 0.12447,
+       "celestial": 0.0085,
+       "war": 0.47428,
+       "famine": 0.00985,
+       "plague": 0.51534,
+       "decline": 0.02951,
+       "tyrant": 0.02817,
+       "control": 0.01058,
+       "machine": 0.00817,
+       "network": 0.02256,
+       "redeemer": 0.00264,
+       "renewal": 0.01307,
+       "deluge": 0.05609,
+       "waters": 0.00983,
+       "winter": 0.00877,
+       "earth": 0.03433,
+       "ecology": 0.02017,
+       "population": 0.04294,
+       "wealth": 0.02669,
+       "inversion": 0.01222,
+       "cycle": 0.00106,
+       "gnosis": 0,
+       "deception": 0.01606
+      },
+      "id": "2027-01/convergence",
+      "question": "Will 3 or more themes run unusually high at once in 2027-01?",
+      "criteria": "Resolves YES if, in 2027-01, at least 3 themes each exceed their own 90th-percentile monthly share (training months) while appearing in 3+ items. Otherwise NO.",
+      "invalidation": "Wrong if fewer than 3 themes run high in 2027-01.",
+      "baseRate": 0.328,
+      "probability": 0.429
+     }
+    ]
+   },
+   "prev": "736008f1ab75be40eacf892ed9a9aa634cc2a745a02ed9ee2b3a34be876480bb",
+   "hash": "be56fbf168c56a007a06ee9bb3cfe6e7332a98d5fdc171a8fcc8939c0cbb88ba"
   }
  ],
- "head": "736008f1ab75be40eacf892ed9a9aa634cc2a745a02ed9ee2b3a34be876480bb"
+ "head": "be56fbf168c56a007a06ee9bb3cfe6e7332a98d5fdc171a8fcc8939c0cbb88ba"
 }
