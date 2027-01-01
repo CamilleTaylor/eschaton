@@ -714,7 +714,181 @@
    },
    "prev": "736008f1ab75be40eacf892ed9a9aa634cc2a745a02ed9ee2b3a34be876480bb",
    "hash": "be56fbf168c56a007a06ee9bb3cfe6e7332a98d5fdc171a8fcc8939c0cbb88ba"
+  },
+  {
+   "seq": 3,
+   "type": "resolution",
+   "issued": "2027-01-01T15:06:42.904Z",
+   "body": {
+    "of": "736008f1ab75be40eacf892ed9a9aa634cc2a745a02ed9ee2b3a34be876480bb",
+    "ofSeq": 1,
+    "target": "2026-12",
+    "data": {
+     "days": 31,
+     "items": 508,
+     "indexGenerated": "2027-01-01T15:06:42.857Z"
+    },
+    "outcomes": [
+     {
+      "id": "2026-12/cataclysm",
+      "y": 1,
+      "value": 0.12795,
+      "brier": {
+       "base": 0.254,
+       "persistence": 0.1989,
+       "convergence": 0.1109
+      }
+     },
+     {
+      "id": "2026-12/war",
+      "y": 1,
+      "value": 0.40748,
+      "brier": {
+       "base": 0.254,
+       "persistence": 0.0243,
+       "convergence": 0.0342
+      }
+     },
+     {
+      "id": "2026-12/plague",
+      "y": 0,
+      "value": 0.01969,
+      "brier": {
+       "base": 0.246,
+       "persistence": 0.6352,
+       "convergence": 0.3906
+      }
+     },
+     {
+      "id": "2026-12/decline",
+      "y": 1,
+      "value": 0.01969,
+      "brier": {
+       "base": 0.254,
+       "persistence": 0.1043,
+       "convergence": 0.0625
+      }
+     },
+     {
+      "id": "2026-12/tyrant",
+      "y": 0,
+      "value": 0.01575,
+      "brier": {
+       "base": 0.254,
+       "persistence": 0.1918,
+       "convergence": 0.1772
+      }
+     },
+     {
+      "id": "2026-12/network",
+      "y": 1,
+      "value": 0.02165,
+      "brier": {
+       "base": 0.254,
+       "persistence": 0.2275,
+       "convergence": 0.25
+      }
+     },
+     {
+      "id": "2026-12/renewal",
+      "y": 1,
+      "value": 0.00787,
+      "brier": {
+       "base": 0.246,
+       "persistence": 0.1529,
+       "convergence": 0.0949
+      }
+     },
+     {
+      "id": "2026-12/deluge",
+      "y": 1,
+      "value": 0.03543,
+      "brier": {
+       "base": 0.254,
+       "persistence": 0.5685,
+       "convergence": 0.3906
+      }
+     },
+     {
+      "id": "2026-12/earth",
+      "y": 1,
+      "value": 0.02362,
+      "brier": {
+       "base": 0.246,
+       "persistence": 0.472,
+       "convergence": 0.326
+      }
+     },
+     {
+      "id": "2026-12/ecology",
+      "y": 1,
+      "value": 0.00984,
+      "brier": {
+       "base": 0.246,
+       "persistence": 0.3422,
+       "convergence": 0.4984
+      }
+     },
+     {
+      "id": "2026-12/population",
+      "y": 1,
+      "value": 0.02362,
+      "brier": {
+       "base": 0.254,
+       "persistence": 0.4942,
+       "convergence": 0.5625
+      }
+     },
+     {
+      "id": "2026-12/wealth",
+      "y": 1,
+      "value": 0.01969,
+      "brier": {
+       "base": 0.254,
+       "persistence": 0.1289,
+       "convergence": 0.0784
+      }
+     },
+     {
+      "id": "2026-12/inversion",
+      "y": 1,
+      "value": 0.01378,
+      "brier": {
+       "base": 0.246,
+       "persistence": 0.22,
+       "convergence": 0.2134
+      }
+     },
+     {
+      "id": "2026-12/deception",
+      "y": 0,
+      "value": 0.00787,
+      "brier": {
+       "base": 0.254,
+       "persistence": 0.1482,
+       "convergence": 0.0818
+      }
+     },
+     {
+      "id": "2026-12/convergence",
+      "y": 1,
+      "value": 3,
+      "brier": {
+       "base": 0.4583,
+       "persistence": 0.3422,
+       "convergence": 0.3422
+      }
+     }
+    ],
+    "meanBrier": {
+     "base": 0.265,
+     "persistence": 0.2834,
+     "convergence": 0.2409
+    }
+   },
+   "prev": "be56fbf168c56a007a06ee9bb3cfe6e7332a98d5fdc171a8fcc8939c0cbb88ba",
+   "hash": "dcb3c095613ade90ea6c8805ea5a803427943b4a466bf6471317d56a0195fb55"
   }
  ],
- "head": "be56fbf168c56a007a06ee9bb3cfe6e7332a98d5fdc171a8fcc8939c0cbb88ba"
+ "head": "dcb3c095613ade90ea6c8805ea5a803427943b4a466bf6471317d56a0195fb55"
 }
